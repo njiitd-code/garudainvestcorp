@@ -14,7 +14,7 @@ const Footer = () => {
               <span className="text-2xl font-bold">Garuda Invest Corp</span>
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
-              SEBI registered Category 2 AIF focused on strategic investments in EMS, Aerospace, and Defence sectors. 
+              Category 2 AIF (SEBI registration in process) focused on strategic investments in EMS, Aerospace, and Defence sectors. 
               Building India's technological sovereignty through strategic capital deployment.
             </p>
             <div className="flex space-x-4">
@@ -54,7 +54,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-700 mt-12 pt-8 text-center">
           <p className="text-gray-300">
-            © 2024 Garuda Invest Corp. All rights reserved. | SEBI Registration No: CAT2-AIF-XXXX-XXXX
+            © 2024 Garuda Invest Corp. All rights reserved. | SEBI Registration: In Process
           </p>
           <p className="text-sm text-gray-400 mt-2">
             Investment in securities market are subject to market risks. Read all related documents carefully before investing.

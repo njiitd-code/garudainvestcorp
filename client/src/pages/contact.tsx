@@ -291,7 +291,7 @@ const Contact = () => {
               <h3 className="text-xl font-bold text-navy mb-4">Minimum Investment</h3>
               <div className="text-3xl font-bold text-gold mb-2">₹1 Crore</div>
               <p className="text-gray-600">
-                As per SEBI regulations for Category 2 AIF investments
+                As per SEBI regulations for Category 2 AIF investments (registration in process)
               </p>
             </div>
           </motion.div>

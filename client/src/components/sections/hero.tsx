@@ -29,7 +29,7 @@ const Hero = () => {
               <span className="text-gold"> Strategic Future</span>
             </h1>
             <p className="text-xl mb-8 text-gray-200 leading-relaxed">
-              SEBI registered Cat 2 AIF focused on EMS, Aerospace, and Defence sectors. 
+              Category 2 AIF (SEBI registration in process) focused on EMS, Aerospace, and Defence sectors. 
               Building tomorrow's strategic capabilities today.
             </p>
             

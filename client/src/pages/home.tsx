@@ -25,9 +25,9 @@ const Home = () => {
             >
               <h2 className="text-4xl font-bold text-navy mb-6">About Garuda Invest Corp</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Garuda Invest Corp is a SEBI registered Category 2 Alternative Investment Fund (AIF) 
-                strategically focused on India's most critical growth sectors: Electronics Manufacturing 
-                Services, Aerospace, and Defence.
+                Garuda Invest Corp is a Category 2 Alternative Investment Fund (AIF) with SEBI registration 
+                in process, strategically focused on India's most critical growth sectors: Electronics 
+                Manufacturing Services, Aerospace, and Defence.
               </p>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                 Our fund leverages deep sector expertise and strategic partnerships to identify and 
@@ -36,7 +36,7 @@ const Home = () => {
               
               <div className="space-y-4 mb-8">
                 {[
-                  "SEBI Registered Cat 2 AIF",
+                  "SEBI Registration in Process",
                   "Strategic Sector Focus",
                   "Experienced Investment Team",
                   "Value-Added Partnership"

@@ -4,32 +4,32 @@ import { Linkedin, Mail } from "lucide-react";
 const Team = () => {
   const teamMembers = [
     {
-      name: "Rajesh Kumar",
+      name: "A. Kumar",
       title: "Managing Partner",
       experience: "15+ years in Defence & Aerospace investments",
       image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
-      bio: "Rajesh brings over 15 years of experience in defence and aerospace investments. Previously served as Investment Director at leading PE firms, with expertise in strategic acquisitions and portfolio management."
+      bio: "A. Kumar brings over 15 years of experience in defence and aerospace investments. Previously served as Investment Director at leading PE firms, with expertise in strategic acquisitions and portfolio management."
     },
     {
-      name: "Priya Sharma", 
+      name: "P. Sharma", 
       title: "Investment Director",
       experience: "12+ years in EMS & Electronics sector",
       image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
-      bio: "Priya specializes in electronics manufacturing and technology investments. Former consultant at McKinsey & Company with deep expertise in operational excellence and supply chain optimization."
+      bio: "P. Sharma specializes in electronics manufacturing and technology investments. Former consultant at leading consulting firms with deep expertise in operational excellence and supply chain optimization."
     },
     {
-      name: "Amit Patel",
+      name: "R. Patel",
       title: "Portfolio Manager", 
       experience: "10+ years in Strategic Investments",
       image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
-      bio: "Amit manages our portfolio companies and drives value creation initiatives. Previously worked at Goldman Sachs and has extensive experience in cross-border transactions and strategic partnerships."
+      bio: "R. Patel manages our portfolio companies and drives value creation initiatives. Previously worked at top-tier investment banks and has extensive experience in cross-border transactions and strategic partnerships."
     },
     {
-      name: "Neha Singh",
+      name: "S. Singh",
       title: "Operations Head",
       experience: "8+ years in Fund Operations", 
       image: "https://images.unsplash.com/photo-1494790108755-2616b332c5c9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400",
-      bio: "Neha oversees fund operations, compliance, and investor relations. Former VP at ICICI Venture with expertise in regulatory compliance and institutional investor management."
+      bio: "S. Singh oversees fund operations, compliance, and investor relations. Former VP at leading financial institutions with expertise in regulatory compliance and institutional investor management."
     }
   ];
 
