@@ -73,8 +73,8 @@ const Contact = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-5xl font-bold mb-6">Get in Touch</h1>
-            <p className="text-xl text-gray-200 max-w-4xl mx-auto leading-relaxed">
+            <h1 className="text-5xl font-bold mb-6 text-black">Get in Touch</h1>
+            <p className="text-xl text-black max-w-4xl mx-auto leading-relaxed">
               Ready to partner with us? Let's discuss investment opportunities 
               in India's strategic sectors
             </p>

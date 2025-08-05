@@ -44,7 +44,7 @@ const Team = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-5xl font-bold mb-6">Our Leadership Team</h1>
+            <h1 className="text-5xl font-bold mb-6 text-black">Our Leadership Team</h1>
             <p className="text-xl text-black max-w-4xl mx-auto leading-relaxed">
               Experienced professionals with deep sector expertise and proven track record 
               in strategic investments
