@@ -35,15 +35,15 @@ const Hero = () => {
             
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <Link href="/contact">
-                <Button size="lg" className="bg-gold hover:bg-gold-dark text-white font-semibold text-lg">
-                  Start Investing <Rocket className="ml-2" size={20} />
+                <Button size="lg" className="bg-gold hover:bg-gold-dark text-white font-bold text-lg">
+                  Start Investing<Rocket className="ml-2" size={20} />
                 </Button>
               </Link>
               <Link href="/about">
                 <Button 
                   size="lg" 
                   variant="outline" 
-                  className="border-2 border-white text-white hover:bg-white hover:text-navy"
+                  className="border-2 border-white text-black hover:bg-white hover:text-navy"
                 >
                   Learn More <ArrowRight className="ml-2" size={20} />
                 </Button>

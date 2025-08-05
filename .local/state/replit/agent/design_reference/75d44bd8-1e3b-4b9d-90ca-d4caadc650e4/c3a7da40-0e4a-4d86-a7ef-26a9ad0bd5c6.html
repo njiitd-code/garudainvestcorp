@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garuda Invest Corp - EMS, Aerospace & Defence Investment Fund</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'navy': '#1e3a8a',
+                        'navy-light': '#1e40af',
+                        'gold': '#f59e0b',
+                        'gold-dark': '#d97706',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter">
+    <!-- Navigation -->
+    <!-- @COMPONENT: Navigation [fixed header with responsive menu] -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-10 bg-gradient-to-r from-navy to-navy-light rounded-lg flex items-center justify-center">
+                            <i class="fas fa-feather-alt text-white text-lg"></i>
+                        </div>
+                        <span class="text-2xl font-bold text-navy">Garuda Invest Corp</span>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-navy hover:text-gold transition-colors duration-300 font-medium">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-gold transition-colors duration-300 font-medium">About</a>
+                    <a href="#team" class="text-gray-700 hover:text-gold transition-colors duration-300 font-medium">Team</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-gold transition-colors duration-300 font-medium">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 hover:text-gold transition-colors duration-300 font-medium">Contact</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-4">
+                    <button class="bg-gold hover:bg-gold-dark text-white px-6 py-2 rounded-lg font-medium transition-colors duration-300">
+                        Invest Now <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-gray-700 hover:text-navy focus:outline-none focus:text-navy">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- Hero Section -->
+    <!-- @COMPONENT: HeroSection [main landing section with CTA] -->
+    <section id="home" class="relative min-h-screen flex items-center">
+        <!-- Modern aerospace technology background -->
+        <div class="absolute inset-0 bg-gradient-to-r from-navy/90 to-navy-light/80" style="background-image: url('https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080'); background-size: cover; background-position: center;"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h1 class="text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Powering India's
+                        <span class="text-gold">Strategic Future</span>
+                    </h1>
+                    <p class="text-xl mb-8 text-gray-200 leading-relaxed">
+                        SEBI registered Cat 2 AIF focused on EMS, Aerospace, and Defence sectors. 
+                        Building tomorrow's strategic capabilities today.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                        <button class="bg-gold hover:bg-gold-dark text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105">
+                            Start Investing <i class="fas fa-rocket ml-2"></i>
+                        </button>
+                        <button class="border-2 border-white text-white hover:bg-white hover:text-navy px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
+                            Learn More <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+
+                    <!-- Key Metrics -->
+                    <div class="grid grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-gold">₹500Cr+</div>
+                            <div class="text-sm text-gray-200">AUM Target</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-gold">25+</div>
+                            <div class="text-sm text-gray-200">Portfolio Companies</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-gold">15%</div>
+                            <div class="text-sm text-gray-200">Target IRR</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden lg:block">
+                    <!-- Investment focus visualization with aerospace technology -->
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+                             alt="Aerospace technology and satellite" 
+                             class="rounded-2xl shadow-2xl w-full h-auto" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: HeroSection -->
+
+    <!-- Investment Focus Areas -->
+    <!-- @COMPONENT: FocusAreas [showcase of investment sectors] -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Our Investment Focus</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Strategically positioned in India's most critical growth sectors
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- EMS Card -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <!-- EMS electronics manufacturing setup -->
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Electronics manufacturing services facility" 
+                         class="rounded-xl w-full h-48 object-cover mb-6" />
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-navy to-navy-light rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-microchip text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy">EMS</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Electronics Manufacturing Services - Driving India's electronic hardware capabilities and reducing import dependency.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li>• PCB Manufacturing</li>
+                        <li>• Component Assembly</li>
+                        <li>• IoT Device Production</li>
+                        <li>• Testing & Quality Control</li>
+                    </ul>
+                </div>
+
+                <!-- Aerospace Card -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <!-- Aerospace technology and satellites -->
+                    <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Aerospace engineering and satellite technology" 
+                         class="rounded-xl w-full h-48 object-cover mb-6" />
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-gold to-gold-dark rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-rocket text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy">Aerospace</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Next-generation aerospace technologies powering India's space ambitions and aviation industry.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li>• Satellite Technology</li>
+                        <li>• UAV Systems</li>
+                        <li>• Propulsion Systems</li>
+                        <li>• Avionics Development</li>
+                    </ul>
+                </div>
+
+                <!-- Defence Card -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <!-- Modern defence equipment -->
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Modern defence equipment and technology" 
+                         class="rounded-xl w-full h-48 object-cover mb-6" />
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-r from-green-600 to-green-700 rounded-lg flex items-center justify-center mr-4">
+                            <i class="fas fa-shield-alt text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-navy">Defence</h3>
+                    </div>
+                    <p class="text-gray-600 mb-6">Strategic defence technologies supporting India's Make in India initiative for national security.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li>• Surveillance Systems</li>
+                        <li>• Cybersecurity Solutions</li>
+                        <li>• Communication Systems</li>
+                        <li>• Advanced Materials</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: FocusAreas -->
+
+    <!-- Statistics Section -->
+    <!-- @COMPONENT: Statistics [key fund metrics and achievements] -->
+    <section class="py-20 bg-gradient-to-r from-navy to-navy-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Fund Performance</h2>
+                <p class="text-xl text-gray-200">Strategic investments driving exceptional returns</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gold mb-2" data-bind="fund.aum">₹500 Cr</div>
+                    <div class="text-white text-lg">Target AUM</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gold mb-2" data-bind="fund.companies">25+</div>
+                    <div class="text-white text-lg">Portfolio Companies</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gold mb-2" data-bind="fund.irr">15%</div>
+                    <div class="text-white text-lg">Target IRR</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-gold mb-2" data-bind="fund.sectors">3</div>
+                    <div class="text-white text-lg">Strategic Sectors</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Statistics -->
+
+    <!-- About Section -->
+    <!-- @COMPONENT: About [fund overview and strategy] -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-navy mb-6">About Garuda Invest Corp</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Garuda Invest Corp is a SEBI registered Category 2 Alternative Investment Fund (AIF) 
+                        strategically focused on India's most critical growth sectors: Electronics Manufacturing 
+                        Services, Aerospace, and Defence.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Our fund leverages deep sector expertise and strategic partnerships to identify and 
+                        nurture companies that are building India's technological sovereignty and strategic capabilities.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-700">SEBI Registered Cat 2 AIF</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-700">Strategic Sector Focus</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-700">Experienced Investment Team</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-700">Value-Added Partnership</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <!-- Professional investment portfolio visualization -->
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+                         alt="Investment portfolio charts and analytics" 
+                         class="rounded-2xl shadow-2xl w-full h-auto" />
+                    
+                    <!-- Floating stats card -->
+                    <div class="absolute -bottom-8 -left-8 bg-white rounded-xl p-6 shadow-xl border">
+                        <div class="text-3xl font-bold text-navy">₹500Cr+</div>
+                        <div class="text-gray-600">Fund Size Target</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About -->
+
+    <!-- Team Section -->
+    <!-- @COMPONENT: Team [leadership team profiles] -->
+    <section id="team" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Our Leadership Team</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Experienced professionals with deep sector expertise and proven track record
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- @MAP: team.map(member => ( -->
+                <!-- Team Member 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+                    <!-- Professional team member portrait -->
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400" 
+                         alt="Professional team member portrait" 
+                         class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
+                    <h3 class="text-xl font-bold text-navy mb-2" data-bind="member.name">Rajesh Kumar</h3>
+                    <p class="text-gold font-medium mb-2" data-bind="member.title">Managing Partner</p>
+                    <p class="text-gray-600 text-sm mb-4" data-bind="member.experience">15+ years in Defence & Aerospace investments</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fab fa-linkedin text-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fas fa-envelope text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+                    <!-- Professional team member portrait -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400" 
+                         alt="Professional team member portrait" 
+                         class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
+                    <h3 class="text-xl font-bold text-navy mb-2" data-bind="member.name">Priya Sharma</h3>
+                    <p class="text-gold font-medium mb-2" data-bind="member.title">Investment Director</p>
+                    <p class="text-gray-600 text-sm mb-4" data-bind="member.experience">12+ years in EMS & Electronics sector</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fab fa-linkedin text-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fas fa-envelope text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+                    <!-- Professional team member portrait -->
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400" 
+                         alt="Professional team member portrait" 
+                         class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
+                    <h3 class="text-xl font-bold text-navy mb-2" data-bind="member.name">Amit Patel</h3>
+                    <p class="text-gold font-medium mb-2" data-bind="member.title">Portfolio Manager</p>
+                    <p class="text-gray-600 text-sm mb-4" data-bind="member.experience">10+ years in Strategic Investments</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fab fa-linkedin text-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fas fa-envelope text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+                    <!-- Professional team member portrait -->
+                    <img src="https://pixabay.com/get/gbfdee5b8dd5af89cfa68bb8f2664c84b856496f1d57ae45f094f4b36159af0a99a04f5a82ade28343a9948bfee7f5d13b180594ccbfa20e8e95cf89dab11ca44_1280.jpg" 
+                         alt="Professional team member portrait" 
+                         class="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
+                    <h3 class="text-xl font-bold text-navy mb-2" data-bind="member.name">Neha Singh</h3>
+                    <p class="text-gold font-medium mb-2" data-bind="member.title">Operations Head</p>
+                    <p class="text-gray-600 text-sm mb-4" data-bind="member.experience">8+ years in Fund Operations</p>
+                    <div class="flex justify-center space-x-3">
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fab fa-linkedin text-lg"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-navy transition-colors duration-200">
+                            <i class="fas fa-envelope text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Team -->
+
+    <!-- Portfolio Section -->
+    <!-- @COMPONENT: Portfolio [showcase of investments] -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Our Portfolio</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Strategic investments across EMS, Aerospace, and Defence sectors
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <!-- Portfolio Company 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
+                    <!-- EMS electronics manufacturing -->
+                    <img src="https://pixabay.com/get/g19cae0bfcee86a7d0abfb77d9fabe773a7bbcc318fdf392f6433a17e3c5bbab9580ea1ae195222d595ab34d7736048be4d16057a5a4d95b084b8bc8f28dcb96d_1280.jpg" 
+                         alt="Advanced electronics manufacturing facility" 
+                         class="rounded-xl w-full h-32 object-cover mb-6" />
+                    <h3 class="text-xl font-bold text-navy mb-2">TechCircuits Pvt Ltd</h3>
+                    <p class="text-gray-600 mb-4">Leading EMS provider specializing in automotive electronics and IoT devices</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full">EMS</span>
+                        <span class="ml-auto text-green-600 font-medium">+25% Growth</span>
+                    </div>
+                </div>
+
+                <!-- Portfolio Company 2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
+                    <!-- Aerospace satellite technology -->
+                    <img src="https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Satellite communication technology development" 
+                         class="rounded-xl w-full h-32 object-cover mb-6" />
+                    <h3 class="text-xl font-bold text-navy mb-2">AeroSpace Dynamics</h3>
+                    <p class="text-gray-600 mb-4">Next-gen satellite communication systems and UAV technology solutions</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full">Aerospace</span>
+                        <span class="ml-auto text-green-600 font-medium">+40% Growth</span>
+                    </div>
+                </div>
+
+                <!-- Portfolio Company 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
+                    <!-- Defence equipment technology -->
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                         alt="Advanced defence communication systems" 
+                         class="rounded-xl w-full h-32 object-cover mb-6" />
+                    <h3 class="text-xl font-bold text-navy mb-2">SecureComm Systems</h3>
+                    <p class="text-gray-600 mb-4">Advanced cybersecurity and secure communication solutions for defence</p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full">Defence</span>
+                        <span class="ml-auto text-green-600 font-medium">+35% Growth</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Investment Approach -->
+            <div class="bg-gradient-to-r from-navy to-navy-light rounded-2xl p-12 text-white">
+                <div class="text-center mb-8">
+                    <h3 class="text-3xl font-bold mb-4">Our Investment Approach</h3>
+                    <p class="text-xl text-gray-200">Strategic, value-driven investments in India's critical sectors</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-search text-2xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Deep Due Diligence</h4>
+                        <p class="text-gray-200">Rigorous evaluation of technology, market, and management capabilities</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-handshake text-2xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Strategic Partnership</h4>
+                        <p class="text-gray-200">Active involvement in strategy, operations, and growth initiatives</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-chart-line text-2xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2">Value Creation</h4>
+                        <p class="text-gray-200">Long-term value creation through operational excellence and market expansion</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Portfolio -->
+
+    <!-- Contact Section -->
+    <!-- @COMPONENT: Contact [contact information and form] -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-4">Get in Touch</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ready to partner with us? Let's discuss investment opportunities
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Contact Information -->
+                <div>
+                    <h3 class="text-2xl font-bold text-navy mb-8">Contact Information</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-medium text-navy">Address</div>
+                                <div class="text-gray-600">Bandra Kurla Complex, Mumbai, Maharashtra 400051</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-medium text-navy">Phone</div>
+                                <div class="text-gray-600">+91 98765 43210</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-medium text-navy">Email</div>
+                                <div class="text-gray-600">investors@garudainvest.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-navy rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                            <div>
+                                <div class="font-medium text-navy">Business Hours</div>
+                                <div class="text-gray-600">Mon - Fri: 9:00 AM - 6:00 PM IST</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Investment portfolio charts visualization -->
+                    <div class="mt-8">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+                             alt="Investment portfolio performance charts and analytics" 
+                             class="rounded-xl w-full h-48 object-cover" />
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <form class="space-y-6">
+                        <!-- @FUNCTIONALITY: Form should validate inputs and send to backend API -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all duration-200" data-implementation="Should validate for required field">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all duration-200" data-implementation="Should validate for required field">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all duration-200" data-implementation="Should validate email format">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all duration-200" data-implementation="Should validate phone format">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Investment Interest</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all duration-200">
+                                <option>EMS Sector</option>
+                                <option>Aerospace Sector</option>
+                                <option>Defence Sector</option>
+                                <option>All Sectors</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent outline-none transition-all duration-200 resize-none" data-implementation="Should validate for minimum length"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gold hover:bg-gold-dark text-white py-4 rounded-lg font-semibold text-lg transition-colors duration-300" data-event="click:handleSubmit" data-implementation="Should validate form before submission">
+                            Send Message <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact -->
+
+    <!-- Footer -->
+    <!-- @COMPONENT: Footer [company information and links] -->
+    <footer class="bg-navy text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-r from-gold to-gold-dark rounded-lg flex items-center justify-center">
+                            <i class="fas fa-feather-alt text-white text-lg"></i>
+                        </div>
+                        <span class="text-2xl font-bold">Garuda Invest Corp</span>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        SEBI registered Category 2 AIF focused on strategic investments in EMS, Aerospace, and Defence sectors. 
+                        Building India's technological sovereignty through strategic capital deployment.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-gold transition-colors duration-200">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-gold transition-colors duration-200">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-gold transition-colors duration-200">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-gold transition-colors duration-200">Home</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-gold transition-colors duration-200">About</a></li>
+                        <li><a href="#team" class="text-gray-300 hover:text-gold transition-colors duration-200">Team</a></li>
+                        <li><a href="#portfolio" class="text-gray-300 hover:text-gold transition-colors duration-200">Portfolio</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-gold transition-colors duration-200">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-gold transition-colors duration-200">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-gold transition-colors duration-200">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-gold transition-colors duration-200">SEBI Disclosures</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-gold transition-colors duration-200">Risk Disclosures</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-300">
+                    © 2024 Garuda Invest Corp. All rights reserved. | SEBI Registration No: CAT2-AIF-XXXX-XXXX
+                </p>
+                <p class="text-sm text-gray-400 mt-2">
+                    Investment in securities market are subject to market risks. Read all related documents carefully before investing.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // TODO: Implement smooth scrolling navigation
+        // TODO: Add form validation and submission logic
+        // TODO: Implement mobile menu toggle
+        // TODO: Add scroll animations and effects
+        // TODO: Integrate with backend API for contact form
+        
+        (function() {
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Add scroll effect to navigation
+            window.addEventListener('scroll', function() {
+                const nav = document.querySelector('nav');
+                if (window.scrollY > 100) {
+                    nav.classList.add('bg-white/95');
+                } else {
+                    nav.classList.remove('bg-white/95');
+                }
+            });
+        })();
+    </script>
+</body>
+</html>

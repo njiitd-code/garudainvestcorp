@@ -39,8 +39,8 @@ const Navigation = () => {
                 href={item.href}
                 className={`font-medium transition-colors duration-300 ${
                   isActive(item.href)
-                    ? "text-navy"
-                    : "text-gray-700 hover:text-gold"
+                    ? "text-black"
+                    : "text-gray-700 hover:text-black"
                 }`}
               >
                 {item.label}
@@ -48,16 +48,16 @@ const Navigation = () => {
             ))}
           </div>
           
-          <div className="hidden md:flex items-center space-x-4">
+          <div className="hidden md:flex text-black items-center space-x-4">
             <Link href="/contact">
-              <Button className="bg-gold hover:bg-gold-dark text-white font-medium">
+              <Button className="bg-gold hover:text-black text-gray-600 font-medium">
                 Invest Now
               </Button>
             </Link>
           </div>
 
           <button
-            className="md:hidden text-gray-700 hover:text-navy focus:outline-none"
+            className="md:hidden text-black hover:text-black focus:outline-none"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -90,7 +90,7 @@ const Navigation = () => {
                 </Link>
               ))}
               <Link href="/contact" onClick={() => setIsMenuOpen(false)}>
-                <Button className="w-full bg-gold hover:bg-gold-dark text-white font-medium">
+                <Button className="w-full text-black font-medium">
                   Invest Now
                 </Button>
               </Link>

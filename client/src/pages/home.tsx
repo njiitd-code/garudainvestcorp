@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle, Search, Handshake, TrendingUp } from "lucide-react";
-
+console.log("Changed nitin!")
 const Home = () => {
   return (
     <div className="pt-20">
@@ -71,7 +71,7 @@ const Home = () => {
               />
               
               <div className="absolute -bottom-8 -left-8 bg-white rounded-xl p-6 shadow-xl border">
-                <div className="text-3xl font-bold text-navy">₹500Cr+</div>
+                <div className="text-3xl font-bold text-navy">₹1000Cr+</div>
                 <div className="text-gray-600">Fund Size Target</div>
               </div>
             </motion.div>
@@ -144,16 +144,16 @@ const Home = () => {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl font-bold text-white mb-6">
+            <h2 className="text-4xl font-bold text-black mb-6">
               Ready to Partner with India's Strategic Future?
             </h2>
-            <p className="text-xl text-white mb-8 leading-relaxed">
+            <p className="text-xl text-black mb-8 leading-relaxed">
               Join us in building India's technological sovereignty through strategic investments 
               in EMS, Aerospace, and Defence sectors.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
-                <Button size="lg" className="bg-gold hover:bg-gold-dark text-white font-semibold">
+                <Button size="lg" className="bg-gold hover:bg-gold-dark text-black font-semibold">
                   Start Investing <ArrowRight className="ml-2" size={20} />
                 </Button>
               </Link>
@@ -161,7 +161,7 @@ const Home = () => {
                 <Button 
                   size="lg" 
                   variant="outline" 
-                  className="border-2 border-white text-white hover:bg-white hover:text-navy"
+                  className="border-2 border-white text-black hover:bg-white hover:text-navy"
                 >
                   View Portfolio
                 </Button>
