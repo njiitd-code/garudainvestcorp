@@ -238,17 +238,17 @@ const Portfolio = () => {
               <div className="bg-white/10 rounded-2xl p-8 backdrop-blur-sm">
                 <div className="text-4xl font-bold text-gold mb-2">2.5x</div>
                 <div className="text-lg mb-2">Average Multiple</div>
-                <div className="text-sm text-white">Across realized investments</div>
+                <div className="text-sm text-black">Across realized investments</div>
               </div>
               <div className="bg-white/10 rounded-2xl p-8 backdrop-blur-sm">
                 <div className="text-4xl font-bold text-gold mb-2">35%</div>
                 <div className="text-lg mb-2">Portfolio CAGR</div>
-                <div className="text-sm text-white">Compound annual growth rate</div>
+                <div className="text-sm text-black">Compound annual growth rate</div>
               </div>
               <div className="bg-white/10 rounded-2xl p-8 backdrop-blur-sm">
                 <div className="text-4xl font-bold text-gold mb-2">100%</div>
                 <div className="text-lg mb-2">Success Rate</div>
-                <div className="text-sm text-white">Positive outcomes to date</div>
+                <div className="text-sm text-black">Positive outcomes to date</div>
               </div>
             </div>
           </motion.div>

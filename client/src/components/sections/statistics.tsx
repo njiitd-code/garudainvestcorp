@@ -20,7 +20,7 @@ const Statistics = () => {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl font-bold text-white mb-4">Fund Performance</h2>
-          <p className="text-xl text-white">Strategic investments driving exceptional returns</p>
+          <p className="text-xl text-black">Strategic investments driving exceptional returns</p>
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
