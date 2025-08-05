@@ -1,7 +1,10 @@
 #!/usr/bin/env node
 
-const { spawn } = require('child_process');
-const path = require('path');
+import { spawn } from 'child_process';
+import { dirname } from 'path';
+import { fileURLToPath } from 'url';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
 
 console.log('🚀 Starting Garuda Invest Corp website...');
 console.log('📂 Project directory:', __dirname);
