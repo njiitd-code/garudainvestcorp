@@ -58,7 +58,7 @@ const Hero = () => {
             >
               <div className="text-center">
                 <div className="text-3xl font-bold text-gold">
-                  <AnimatedCounter end={500} prefix="₹" suffix="Cr+" />
+                  <AnimatedCounter end={1000} prefix="₹" suffix="Cr+" />
                 </div>
                 <div className="text-sm text-gray-200">AUM Target</div>
               </div>
@@ -70,7 +70,7 @@ const Hero = () => {
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-gold">
-                  <AnimatedCounter end={15} suffix="%" />
+                  <AnimatedCounter end={20} suffix="%" />
                 </div>
                 <div className="text-sm text-gray-200">Target IRR</div>
               </div>
