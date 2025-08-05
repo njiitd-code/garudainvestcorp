@@ -45,7 +45,7 @@ const Team = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-5xl font-bold mb-6">Our Leadership Team</h1>
-            <p className="text-xl text-gray-200 max-w-4xl mx-auto leading-relaxed">
+            <p className="text-xl text-white max-w-4xl mx-auto leading-relaxed">
               Experienced professionals with deep sector expertise and proven track record 
               in strategic investments
             </p>
@@ -112,7 +112,7 @@ const Team = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-4">Collective Expertise</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-black max-w-3xl mx-auto">
               Our team combines decades of experience across investment banking, 
               private equity, and sector-specific operational expertise
             </p>
@@ -146,7 +146,7 @@ const Team = () => {
               >
                 <div className="text-4xl font-bold text-gold mb-4">{expertise.stat}</div>
                 <h3 className="text-xl font-bold text-navy mb-4">{expertise.title}</h3>
-                <p className="text-gray-600">{expertise.description}</p>
+                <p className="text-black">{expertise.description}</p>
               </motion.div>
             ))}
           </div>
@@ -164,14 +164,14 @@ const Team = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-4">Advisory Board</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-black max-w-3xl mx-auto">
               Strategic advisors with deep industry knowledge and government relations
             </p>
           </motion.div>
 
           <div className="bg-gradient-to-r from-navy to-navy-light rounded-2xl p-12 text-white text-center">
             <h3 className="text-2xl font-bold mb-6">Distinguished Industry Leaders</h3>
-            <p className="text-lg text-gray-200 mb-8 leading-relaxed">
+            <p className="text-lg text-white mb-8 leading-relaxed">
               Our advisory board includes former defence secretaries, aerospace industry veterans, 
               electronics manufacturing experts, and senior government officials who provide strategic 
               guidance and help navigate regulatory landscapes.
@@ -179,15 +179,15 @@ const Team = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div>
                 <div className="text-3xl font-bold text-gold mb-2">5+</div>
-                <div className="text-gray-200">Former Government Officials</div>
+                <div className="text-white">Former Government Officials</div>
               </div>
               <div>
                 <div className="text-3xl font-bold text-gold mb-2">10+</div>
-                <div className="text-gray-200">Industry Veterans</div>
+                <div className="text-white">Industry Veterans</div>
               </div>
               <div>
                 <div className="text-3xl font-bold text-gold mb-2">25+</div>
-                <div className="text-gray-200">Subject Matter Experts</div>
+                <div className="text-white">Subject Matter Experts</div>
               </div>
             </div>
           </div>
