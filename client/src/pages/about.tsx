@@ -34,12 +34,12 @@ const About = () => {
               viewport={{ once: true }}
             >
               <h2 className="text-4xl font-bold text-navy mb-6">Our Mission</h2>
-              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+              <p className="text-lg text-black mb-6 leading-relaxed">
                 Garuda Invest Corp is a Category 2 Alternative Investment Fund (AIF) with SEBI registration 
                 in process, strategically focused on India's most critical growth sectors: Electronics 
                 Manufacturing Services, Aerospace, and Defence.
               </p>
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+              <p className="text-lg text-black mb-8 leading-relaxed">
                 Our fund leverages deep sector expertise and strategic partnerships to identify and 
                 nurture companies that are building India's technological sovereignty and strategic capabilities. 
                 We believe in the transformative power of strategic capital deployment in critical sectors.
@@ -64,7 +64,7 @@ const About = () => {
                     <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-4">
                       <CheckCircle className="text-white" size={16} />
                     </div>
-                    <span className="text-gray-700">{item}</span>
+                    <span className="text-black">{item}</span>
                   </motion.div>
                 ))}
               </div>
@@ -99,7 +99,7 @@ const About = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-4">Our Core Values</h2>
-            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+            <p className="text-xl text-black max-w-3xl mx-auto">
               Principles that guide our investment decisions and partnerships
             </p>
           </motion.div>
@@ -141,7 +141,7 @@ const About = () => {
                     <IconComponent className="text-white" size={32} />
                   </div>
                   <h3 className="text-xl font-bold text-navy mb-3">{value.title}</h3>
-                  <p className="text-gray-600">{value.description}</p>
+                  <p className="text-black">{value.description}</p>
                 </motion.div>
               );
             })}
@@ -173,7 +173,7 @@ const About = () => {
               viewport={{ once: true }}
             >
               <h2 className="text-4xl font-bold text-navy mb-6">Fund Strategy</h2>
-              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+              <p className="text-lg text-black mb-6 leading-relaxed">
                 Our investment strategy is built on deep sector knowledge, rigorous due diligence, 
                 and a commitment to supporting India's strategic industrial capabilities.
               </p>
@@ -181,7 +181,7 @@ const About = () => {
               <div className="space-y-6">
                 <div>
                   <h3 className="text-xl font-semibold text-navy mb-2">Investment Criteria</h3>
-                  <p className="text-gray-600">
+                  <p className="text-black">
                     We target companies with strong management teams, differentiated technology, 
                     scalable business models, and significant market opportunities in our focus sectors.
                   </p>

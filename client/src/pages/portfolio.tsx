@@ -127,7 +127,7 @@ const Portfolio = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-4">Portfolio Companies</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-black max-w-3xl mx-auto">
               We partner with visionary founders driving innovation across strategic sectors
             </p>
           </motion.div>
@@ -155,8 +155,8 @@ const Portfolio = () => {
                     <span className="text-sm font-medium text-green-600">{company.growth}</span>
                   </div>
                   <h3 className="text-xl font-bold text-navy mb-2">{company.name}</h3>
-                  <p className="text-gray-600 mb-4 text-sm leading-relaxed">{company.description}</p>
-                  <div className="flex items-center justify-between text-sm text-gray-500">
+                  <p className="text-black mb-4 text-sm leading-relaxed">{company.description}</p>
+                  <div className="flex items-center justify-between text-sm text-black">
                     <span>Stage: {company.stage}</span>
                     <TrendingUp size={16} className="text-green-500" />
                   </div>
@@ -178,7 +178,7 @@ const Portfolio = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-4">Our Investment Approach</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-black max-w-3xl mx-auto">
               Strategic, value-driven investments with active partnership
             </p>
           </motion.div>
@@ -215,7 +215,7 @@ const Portfolio = () => {
                     <IconComponent className="text-white" size={32} />
                   </div>
                   <h4 className="text-xl font-bold mb-4 text-navy">{approach.title}</h4>
-                  <p className="text-gray-600">{approach.description}</p>
+                  <p className="text-black">{approach.description}</p>
                 </motion.div>
               );
             })}

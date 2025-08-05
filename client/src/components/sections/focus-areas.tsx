@@ -55,7 +55,7 @@ const FocusAreas = () => {
           viewport={{ once: true }}
         >
           <h2 className="text-4xl font-bold text-navy mb-4">Our Investment Focus</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-black max-w-3xl mx-auto">
             Strategically positioned in India's most critical growth sectors
           </p>
         </motion.div>
@@ -83,8 +83,8 @@ const FocusAreas = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-navy">{area.title}</h3>
                 </div>
-                <p className="text-gray-600 mb-6">{area.description}</p>
-                <ul className="text-sm text-gray-500 space-y-2">
+                <p className="text-black mb-6">{area.description}</p>
+                <ul className="text-sm text-black space-y-2">
                   {area.features.map((feature) => (
                     <li key={feature}>• {feature}</li>
                   ))}

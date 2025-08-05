@@ -283,7 +283,7 @@ const Contact = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-8">Ready to Invest?</h2>
-            <p className="text-xl text-gray-800 max-w-3xl mx-auto mb-8">
+            <p className="text-xl text-black max-w-3xl mx-auto mb-8">
               Join us in building India's strategic future through investments in 
               EMS, Aerospace, and Defence sectors.
             </p>

@@ -75,8 +75,8 @@ const Team = () => {
                   <div className="flex-1 text-center md:text-left">
                     <h3 className="text-2xl font-bold text-navy mb-2">{member.name}</h3>
                     <p className="text-gold font-medium text-lg mb-2">{member.title}</p>
-                    <p className="text-gray-600 text-sm mb-4">{member.experience}</p>
-                    <p className="text-gray-700 leading-relaxed mb-6">{member.bio}</p>
+                    <p className="text-black text-sm mb-4">{member.experience}</p>
+                    <p className="text-black leading-relaxed mb-6">{member.bio}</p>
                     <div className="flex justify-center md:justify-start space-x-4">
                       <a 
                         href="#" 

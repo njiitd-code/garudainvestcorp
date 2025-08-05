@@ -24,12 +24,12 @@ const Home = () => {
               viewport={{ once: true }}
             >
               <h2 className="text-4xl font-bold text-navy mb-6">About Garuda Invest Corp</h2>
-              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+              <p className="text-lg text-black mb-6 leading-relaxed">
                 Garuda Invest Corp is a Category 2 Alternative Investment Fund (AIF) with SEBI registration 
                 in process, strategically focused on India's most critical growth sectors: Electronics 
                 Manufacturing Services, Aerospace, and Defence.
               </p>
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+              <p className="text-lg text-black mb-8 leading-relaxed">
                 Our fund leverages deep sector expertise and strategic partnerships to identify and 
                 nurture companies that are building India's technological sovereignty and strategic capabilities.
               </p>
@@ -45,7 +45,7 @@ const Home = () => {
                     <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-4">
                       <CheckCircle className="text-white" size={16} />
                     </div>
-                    <span className="text-gray-700">{item}</span>
+                    <span className="text-black">{item}</span>
                   </div>
                 ))}
               </div>
@@ -90,7 +90,7 @@ const Home = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-4">Our Investment Approach</h2>
-            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+            <p className="text-xl text-black max-w-3xl mx-auto">
               Strategic, value-driven investments in India's critical sectors
             </p>
           </motion.div>
@@ -127,7 +127,7 @@ const Home = () => {
                     <IconComponent className="text-white" size={32} />
                   </div>
                   <h4 className="text-xl font-bold mb-2 text-navy">{approach.title}</h4>
-                  <p className="text-gray-700">{approach.description}</p>
+                  <p className="text-black">{approach.description}</p>
                 </motion.div>
               );
             })}
