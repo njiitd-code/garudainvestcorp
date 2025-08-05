@@ -14,7 +14,7 @@ const About = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-5xl font-bold mb-6">About Garuda Invest Corp</h1>
+            <h1 className="text-5xl font-bold mb-6 text-black">About Garuda Invest Corp</h1>
             <p className="text-xl text-black max-w-4xl mx-auto leading-relaxed">
               Building India's technological sovereignty through strategic investments in 
               critical growth sectors

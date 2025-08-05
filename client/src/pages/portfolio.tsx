@@ -81,7 +81,7 @@ const Portfolio = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-5xl font-bold mb-6">Our Portfolio</h1>
-            <p className="text-xl text-gray-200 max-w-4xl mx-auto leading-relaxed">
+            <p className="text-xl text-black max-w-4xl mx-auto leading-relaxed">
               Strategic investments across EMS, Aerospace, and Defence sectors driving 
               India's technological advancement
             </p>
