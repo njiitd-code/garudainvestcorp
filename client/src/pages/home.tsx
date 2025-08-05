@@ -90,7 +90,7 @@ const Home = () => {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold text-navy mb-4">Our Investment Approach</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
               Strategic, value-driven investments in India's critical sectors
             </p>
           </motion.div>
@@ -127,7 +127,7 @@ const Home = () => {
                     <IconComponent className="text-white" size={32} />
                   </div>
                   <h4 className="text-xl font-bold mb-2 text-navy">{approach.title}</h4>
-                  <p className="text-gray-600">{approach.description}</p>
+                  <p className="text-gray-700">{approach.description}</p>
                 </motion.div>
               );
             })}
@@ -147,7 +147,7 @@ const Home = () => {
             <h2 className="text-4xl font-bold text-white mb-6">
               Ready to Partner with India's Strategic Future?
             </h2>
-            <p className="text-xl text-gray-200 mb-8 leading-relaxed">
+            <p className="text-xl text-white mb-8 leading-relaxed">
               Join us in building India's technological sovereignty through strategic investments 
               in EMS, Aerospace, and Defence sectors.
             </p>
